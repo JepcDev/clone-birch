@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-};
+  reactStrictMode: true,
+  allowedDevOrigins: ['192.168.2.120'], // Opcional
+}
 
-export default nextConfig;
+export default nextConfig
